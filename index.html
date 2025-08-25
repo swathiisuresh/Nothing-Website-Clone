@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-white dark:bg-black">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nothing India — Hero Clone</title>
+  <!-- Tailwind CSS (via CDN for simplicity) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="relative overflow-x-hidden">
+
+
+
+  <!-- Header -->
+  <header class="fixed inset-x-0 top-0 z-50 h-[80px] flex items-center">
+    <div class="mx-auto w-full max-w-lg px-4">
+      <div class="bg-white/70 dark:bg-white backdrop-blur rounded-lg p-1 flex items-center justify-between">
+        <!-- Left: Menu icon -->
+        <button class="p-3 flex items-center justify-center text-black" aria-label="Menu">
+          <div class="grid grid-cols-3 gap-1 text-gray-700 dark:text-black">
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+          </div>
+        </button>
+
+        <!-- Center: Logo -->
+        <a href="/" class="font-ndot-55 font-display text-center text-lg sm:text-xl text-gray-900 dark:text-black">
+          NOTHING(R)
+        </a>
+
+        <!-- Right: Dots icon -->
+        <button class="p-3 flex items-center justify-center" aria-label="Cart">
+          <div class="grid grid-cols-3 gap-1 text-gray-700 dark:text-black">
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+            <span class="h-1 w-1 rounded-full bg-current"></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+   <!-- section 1 -->
+  <section class="min-h-screen flex items-end justify-center relative pt-16 px-[761px] pb-6 sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/hero1.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <!-- Live Calendar -->
+    <div class="absolute top-[300px] right-[260px] bg-white p-6 rounded-2xl font-ndot-55 calendar-container shadow-lg h-[145px]">
+      <div id="live-calendar" class="relative">
+        <div class="flex justify-between items-center mb-4">
+          <div class="w-2 h-2 rounded-full bg-red-500"></div>
+          <div class="text-xs uppercase tracking-widest day text-gray-500"></div>
+        </div>
+        <div class="text-6xl date-number font-bold text-black"></div>
+        <div class="text-sm uppercase tracking-wider text-black mt-2">
+          <span class="month"></span>
+          <span class="year ml-1"></span>
+        </div>
+      </div>
+    </div>
+    <!-- clock -->
+
+<div class="relative w-[200px] h-30 right-[150px] bottom-[400px]  rounded-full shadow-lg flex items-center justify-center">
+
+    <!-- Tick Marks -->
+    <div class="relative w-64 h-64 flex items-center justify-center">
+    <svg class="absolute w-full h-full" viewBox="0 0 100 100">
+      <!-- Clock face (white circle) -->
+      <circle cx="50" cy="50" r="35" fill="white" stroke="black" stroke-width="1"/>
+      
+      <!-- Tick Marks -->
+      <g id="ticks"></g>
+    </svg>
+
+    <!-- Hour Hand -->
+    <div id="hour" class="hand w-1.5 h-20 bg-black rounded"></div>
+
+    <!-- Minute Hand -->
+    <div id="minute" class="hand w-1 h-28 bg-black rounded"></div>
+
+    <!-- Second Hand -->
+    <div id="second" class="hand w-0.5 h-32 bg-red-600 rounded"></div>
+
+    <!-- Center Dot -->
+    <div class="absolute w-3 h-3 bg-black rounded-full"></div>
+  </div>
+  </div>
+
+    
+    
+    <div class="product-card-wrap">
+            <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8" style="background-color: hsl(var(--grey-darker) / .6);">
+                <!-- Left side: Text -->
+                <div class="card-left">
+<div class="card-title text-lg font-semibold text-black font-ndot-55">Come to Play.</div>                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">phone (3)</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="assets/images/Phone-3-white.png"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2" style="font-family:Ndot;">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+  <!-- section 2 -->
+  <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/hero2.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">Headphone (1)</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/Headphone1-white.png"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+
+  <!-- section 3 -->
+   <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/284af5cf5a6d5ff23749cdc63992d63d22ae186b-4096x2305.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">cmf watch 3 pro</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0043_CMF-Watch-3-Pro-Orange.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+        </div>
+    </div>
+  </section>
+<!-- section 4 -->
+   <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/hero3.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">phone 3a pro</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0010_Phone-3a-Pro-black.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+        </div>
+    </div>
+  </section>
+<!-- section 5 -->
+   <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/hero4.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">phone (3a)</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0008_Phone-3a-black.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+        </div>
+    </div>
+  </section>
+
+<!-- section 6 -->
+   <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/phone3-hero.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">cmf phone 2 pro</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0054_CMF-Phone-2-Pro-Orange.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+        </div>
+    </div>
+  </section>
+
+<!-- section 7 -->
+  <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/man.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">cmf buds 2 plus</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0080_CMF-Buds-2-Plus-case-blue.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+        </div>
+    </div>
+  </section>
+
+<!-- section 8 -->
+   <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/runwoman.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">Ear open</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0028_Ear-_open_-white.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+<!-- section 9 -->
+   <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/b&w.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">ear</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0024_Ear-black.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+
+  <!-- section 10 -->
+      <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/yellowglass.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">ear (a)</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0026_Ear-a-white.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+
+  <!-- section 11 -->
+      <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/manleg.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">phone (2a) plus</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0016_Phone-2a-Plus-Black.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+<!-- section 12 -->
+    <section class="min-h-screen flex items-end justify-center relative pt-16 pb-6 px-[761px] sm:pt-24 sm:pb-8 w-40 sm:w-56 md:w-64 lg:w-[900px] h-auto mx-auto" style="background-image: url('./assets/images/2women.avif'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="product-card-wrap">
+        <div class="product-card flex items-center justify-between bg-gray-400 backdrop-blur-md rounded-xl px-3 py-4 shadow-lg w-[420px] max-w-[90%] mb-8">
+                <!-- Left side: Text -->
+                <div class="card-left">
+                <div class="card-title text-lg font-semibold text-black">Come to Play.</div>
+                <div class="card-sub mt-1">
+                    <span class="font-display text-xl text-black">phone (2a)</span>
+                </div>
+                </div>
+
+                <!-- Right side: Image + Shop -->
+                <div class="thumb-wrap flex flex-col items-center">
+                <div class="thumb">
+                    <img src="./assets/images/0000s_0013_Phone-2a-white.webp"
+                        alt="Phone product"
+                        class="w-20 h-auto">
+                </div>
+                <div class="shop-pill mt-2">SHOP</div>
+                </div>
+            </div>
+    </div>
+  </section>
+
+
+
+  <!-- footer -->
+   <footer class="relative bg-black text-white min-h-screen flex flex-col justify-between items-center px-6 py-10 ">
+
+  <!-- Background Dots Grid -->
+  <div class="absolute inset-0 bg-grid pointer-events-none"></div>
+
+  <!-- Center Menu -->
+  <div class="relative z-10 flex flex-col items-center gap-6 text-2xl font-dot gap-6 text-2xl font-dot font-ndot-55">
+    <a href="#" class="hover:opacity-70">OFFERS</a>
+    <a href="#" class="hover:opacity-70">SHOP ALL</a>
+    <a href="#" class="hover:opacity-70">PHONES</a>
+    <a href="#" class="hover:opacity-70">AUDIO</a>
+    <a href="#" class="hover:opacity-70">WATCHES</a>
+    <a href="#" class="hover:opacity-70">ACCESSORIES</a>
+    <a href="#" class="hover:opacity-70">CMF</a>
+  </div>
+
+  <!-- Support Section -->
+  <div class="relative z-10 mt-10 flex flex-col gap-2 w-full max-w-md">
+    <button class="bg-neutral-900 rounded-xl px-4 py-3 flex justify-between items-center text-sm">SUPPORT <span></span></button>
+    <button class="bg-neutral-900 rounded-xl px-4 py-3 flex justify-between items-center text-sm">NEWSLETTER <span></span></button>
+    <button class="bg-neutral-900 rounded-xl px-4 py-3 flex justify-between items-center text-sm">STORE: UNITED KINGDOM <span></span></button>
+    <button class="bg-neutral-900 rounded-xl px-4 py-3 flex justify-between items-center text-sm">LANGUAGES: EN <span>▼</span></button>
+  </div>
+
+  <!-- Bottom Links -->
+  <div class="relative z-10 w-full flex justify-between text-xs mt-10">
+    <div class="flex gap-4">
+      <a href="#" class="hover:opacity-70">COMMUNITY</a>
+      <a href="#" class="hover:opacity-70">STORES</a>
+      <a href="#" class="hover:opacity-70">CONTACT</a>
+      <a href="#" class="hover:opacity-70">CAREERS</a>
+      <a href="#" class="hover:opacity-70">LEGAL</a>
+    </div>
+    <div class="flex gap-4">
+      <a href="#" class="hover:opacity-70">INSTAGRAM</a>
+      <a href="#" class="hover:opacity-70">YOUTUBE</a>
+      <a href="#" class="hover:opacity-70">X</a>
+      <a href="#" class="hover:opacity-70">TIKTOK</a>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- GSAP Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script>
+    // Fade-in animations in sequence
+    gsap.timeline()
+      .to("#headline",    { duration: 1.2, opacity: 1, y: -20 })
+      .to("#subhead",     { duration: 1.0, opacity: 1, y: -10 }, "-=0.6")
+      .to("#cta",         { duration: 0.8, opacity: 1, y: -5 }, "-=0.5")
+      .to("#hero-img",    { duration: 1.0, opacity: 1, y: -20 }, "-=0.8");
+
+    // Live Calendar Update
+    function updateCalendar() {
+      const now = new Date();
+      const dateNumber = document.querySelector('.date-number');
+      const month = document.querySelector('.month');
+      const year = document.querySelector('.year');
+      const day = document.querySelector('.day');
+
+      dateNumber.textContent = now.getDate();
+      month.textContent = now.toLocaleString('en-US', { month: 'short' });
+      year.textContent = now.getFullYear();
+      day.textContent = now.toLocaleString('en-US', { weekday: 'long' });
+    }
+
+    // Update immediately and then every second
+    updateCalendar();
+    setInterval(updateCalendar, 1000);
+
+    function updateClock() {
+      const now = new Date();
+      const seconds = now.getSeconds();
+      const minutes = now.getMinutes();
+      const hours = now.getHours();
+
+      const secondDeg = ((seconds / 60) * 360) + 90;
+      const minuteDeg = ((minutes / 60) * 360) + ((seconds / 60) * 6) + 90;
+      const hourDeg = ((hours / 12) * 360) + ((minutes / 60) * 30) + 90;
+
+      document.getElementById("second").style.transform = `rotate(${secondDeg}deg)`;
+      document.getElementById("minute").style.transform = `rotate(${minuteDeg}deg)`;
+      document.getElementById("hour").style.transform = `rotate(${hourDeg}deg)`;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+   <!-- White Dots Overlay (above everything) -->
+  <!-- White Dots Overlay -->
+<div class="fixed inset-0 z-[99999] pointer-events-none"
+     style="background-image: radial-gradient(circle, white 2px, transparent 1px);
+            background-size: 120px 120px;">
+</div>
+
+</body>
+</html>
